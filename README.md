@@ -7,6 +7,7 @@
 ## Skills
 
 - Java (Basic)
+- Python
 - SQL
 - MongoDB
 - HTML
