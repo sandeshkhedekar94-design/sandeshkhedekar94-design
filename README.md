@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Sandesh Khedekar 👋
 
-<!--
-**sandeshkhedekar94-design/sandeshkhedekar94-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student (2025–2027)
 
-Here are some ideas to get you started:
+💻 Aspiring Technical Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- Java (Basic)
+- SQL
+- MongoDB
+- HTML
+- CSS
+- JavaScript
+- PHP
+- Git
+- REST APIs
+
+## Projects
+
+🚀 AI Interview Coach
+
+🛒 E-Commerce Website
+
+## Currently Learning
+
+- SQL Optimization
+- Java OOP
+- REST APIs
+- Technical Analysis
